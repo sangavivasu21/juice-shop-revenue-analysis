@@ -1,0 +1,1 @@
+The highest revenue is ₹2800, achieved at both ₹35 and ₹40. However, ₹35 is the better selling price because it generates the same revenue while selling more bottles. Therefore, the shop owner should choose ₹35 to maximize customer purchases and maintain the highest revenue.
